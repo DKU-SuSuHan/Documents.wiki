@@ -9,6 +9,8 @@
 ### 공통
 - [API 명세서](https://sujeong-resume.notion.site/API-5c9b29c91b9840e2b0dc0385f581db86?pvs=4)
 
+### 프론트엔드
+
 ### 백엔드
 - [백엔드 개발 일정](https://github.com/orgs/DKU-SuSuHan/projects/4)
 
