@@ -17,4 +17,4 @@
 - [백엔드 개발 일정](https://github.com/orgs/DKU-SuSuHan/projects/4)
 
 - [ERD 설계](https://www.erdcloud.com/d/mjwQ27fH2R9SNfCQn)
-![](https://velog.velcdn.com/images/sujeong11/post/f1ea051f-7252-48ed-b327-c665ace72438/image.png)
+![](https://velog.velcdn.com/images/sujeong11/post/f0f33612-3753-4aad-b822-dfabc75023aa/image.png)
