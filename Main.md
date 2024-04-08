@@ -14,7 +14,7 @@
 ### 프론트엔드
 
 ### 백엔드
-- [백엔드 개발 일정](https://github.com/orgs/DKU-SuSuHan/projects/4)
+- [백엔드 개발 일정](https://github.com/orgs/DKU-SuSuHan/projects/10/views/1)
 
 - [ERD 설계](https://www.erdcloud.com/d/mjwQ27fH2R9SNfCQn)
 ![](https://velog.velcdn.com/images/sujeong11/post/e5e42dcc-8382-4371-a88c-fe4f16d9b06b/image.png)
