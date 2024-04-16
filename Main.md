@@ -10,7 +10,7 @@
 
 ### 공통
 
-- [개발일정](https://sujeong-resume.notion.site/444a05210e954b67a667d23b7cfe96d7?pvs=4)
+- [개발 일정](https://sujeong-resume.notion.site/444a05210e954b67a667d23b7cfe96d7?pvs=4)
 
 - [API 명세서](https://sujeong-resume.notion.site/API-5c9b29c91b9840e2b0dc0385f581db86?pvs=4)
 
